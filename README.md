@@ -18,6 +18,7 @@ the published version of the paper.
 | `experiments/results_v2.json` | Machine-readable results (canonical numbers of the full run). |
 | `experiments/figures/` | The six vector figures of the manuscript (`make_figures.py`, needs matplotlib). |
 | `analysis/` | Experiment log and analysis (`ANALYSIS.md`, `analysis.tex`). |
+| `hardware/iqm/` | IQM Garnet device validation: H4 shot-noise privacy test and H2 expectation-fidelity series (`exp_h*.py`, `iqm_harness.py`, simulator-trained `thetas/`), committed device outputs in `results/`, calibration snapshot `CALIBRATION_2026-12-29.md`, and figures (`make_hardware_figures.py`). Device runs in `results/` carry `is_hardware_result: true`; synthetic-mode outputs are code-path checks only. |
 
 ## Reproducing
 
