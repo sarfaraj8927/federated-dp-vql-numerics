@@ -19,6 +19,7 @@ the published version of the paper.
 | `experiments/figures/` | The six vector figures of the manuscript (`make_figures.py`, needs matplotlib). |
 | `analysis/` | Experiment log and analysis (`ANALYSIS.md`, `analysis.tex`). |
 | `hardware/iqm/` | IQM Garnet device validation: H4 shot-noise privacy test and H2 expectation-fidelity series (`exp_h*.py`, `iqm_harness.py`, simulator-trained `thetas/`), committed device outputs in `results/`, calibration snapshot `CALIBRATION_2026-12-29.md`, and figures (`make_hardware_figures.py`). Device runs in `results/` carry `is_hardware_result: true`; synthetic-mode outputs are code-path checks only. |
+| `kaggle/` | GPU (PyTorch/CUDA) follow-up: batched state-vector simulator with adjoint gradients (`kaggle_gpu_experiments.py`) and the executed pilot outputs in `results/` (CUDA self-test, 20-qubit E2 pilot 8/8 cells, E6b barren sweep to q=20, with checkpoints; Tesla T4, float32). The paper-scale preset has not been run. |
 
 ## Reproducing
 
